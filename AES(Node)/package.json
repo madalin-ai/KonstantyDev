@@ -1,0 +1,15 @@
+{
+  "name": "aes-encode-decode",
+  "version": "1.0.0",
+  "description": "AES encoding & decoding boilerplate using Node.js crypto",
+  "main": "src/aes.js",
+  "type": "module",
+  "scripts": {
+    "example": "node example.js",
+    "encrypt": "node cli.js encrypt",
+    "decrypt": "node cli.js decrypt"
+  },
+  "engines": {
+    "node": ">=18.0.0"
+  }
+}
