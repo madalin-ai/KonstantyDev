@@ -1,3 +1,6 @@
+https://drive.google.com/file/d/1wiZuYdm4YTneDBilmh7FOJ-VkvidPzRk/view?usp=sharing
+
+
 # AES-QT — AES Encrypt & Decrypt (Qt)
 
 A desktop application for **AES encryption and decryption** built with **Qt 6** and **OpenSSL**. It supports AES-128-CBC and AES-256-CBC with password-based key derivation (PBKDF2-HMAC-SHA256).
